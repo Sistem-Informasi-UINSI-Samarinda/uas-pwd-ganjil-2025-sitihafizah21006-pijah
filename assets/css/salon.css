@@ -1,0 +1,101 @@
+
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #ffffff;
+}
+
+.hero{
+    display: flex;                 
+    min-height: calc(100vh - 140px);
+    padding: 60px 80px;             
+    gap: 40px;                      
+    background: #ffffff;
+}
+
+.hero-left{
+    flex: 1;                        
+    display: flex;
+    align-items: center;            
+}
+
+.logo{
+    width: 380px;
+}
+
+.hero-right{
+    flex: 1;
+    position: relative;             
+}
+
+
+.foto{
+    position: absolute;             
+    width: 300px;
+    border-radius: 18px;            
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+
+.foto1{
+    bottom: 120px;
+    left: 90px;
+    width: 210px; 
+    object-fit: cover;              
+    z-index: 1;                    
+}
+
+.foto2{
+    bottom: 70px;
+    left: 300px;
+    width: 220px; 
+    object-fit: cover;
+    z-index: 2;
+}
+
+.foto3{
+    top: 210px;
+    left: 120px;
+    width: 350px;
+    height: 200px;
+    object-fit: cover;
+    z-index: 3;
+}
+
+@media (max-width: 768px){
+    .hero{
+        flex-direction: column;
+        padding: 30px 20px;
+        background: #ffffff;
+    }
+
+    .hero-left{
+        justify-content: center;
+        margin-bottom: 25px;
+    }
+
+    .logo{
+        width: 260px;
+    }
+
+    .hero-right{
+        position: static;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .foto{
+        position: static;
+        width: 100%;
+        max-width: 360px;
+        height: 220px;
+        object-fit: cover;
+    }
+}
+

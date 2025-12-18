@@ -1,0 +1,86 @@
+body{
+    background: #ffffff;
+    color: dodgerblue; 
+}
+
+.foto-rambut,
+.foto-creambath,
+.foto-kuku,
+.foto-makup{
+    display: flex;
+    gap: 20px;
+    justify-content: center; 
+    margin-left: 0;
+}
+
+.foto-rambut img,
+.foto-creambath img,
+.foto-kuku img,
+.foto-makup img{
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.item{
+    background: #ffe9e9;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.item .nama{
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: dodgerblue;
+}
+
+.item .harga{
+    margin-top: 4px;
+    font-size: 13px;
+    color: hotpink;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.judul{
+    font-size: 25px;
+    text-align: center;
+}
+
+.text{
+    font-size: 20px;
+    margin-top: -15px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .foto-rambut,
+    .foto-creambath,
+    .foto-kuku,
+    .foto-makup{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .item{
+        width: 45%;
+    }
+
+    .judul{
+        font-size: 20px;
+    }
+
+    .text{
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 400px){
+    .item{
+        width: 90%;
+    }
+}

@@ -1,0 +1,78 @@
+body {
+    font-family: Arial;
+    background: #ffe9e9; 
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: dodgerblue;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff0f6;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #f2b6cf;
+    text-align: center;
+}
+
+th {
+    background: dodgerblue;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #ffe3ef;
+}
+
+tr:hover {
+    background: #ffd1e6;
+}
+
+a.btn {
+    padding: 7px 14px;
+    text-decoration: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.edit {
+    background: dodgerblue;
+}
+
+.edit:hover {
+    background: #1c75d8;
+}
+
+.hapus {
+    background: hotpink;
+}
+
+.hapus:hover {
+    background: #ff3d8f;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 22px;
+    background: dodgerblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.back:hover {
+    background: #1c75d8;
+}
